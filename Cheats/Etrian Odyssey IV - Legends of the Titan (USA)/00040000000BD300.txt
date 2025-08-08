@@ -3,6 +3,9 @@
 [Max Money]
 08205DC8 05F5E0FF
 
+[Max Burst Gauge]
+08205DD2 000001F4
+
 [Daytime Changer]
 28205DD0 00000011
 
