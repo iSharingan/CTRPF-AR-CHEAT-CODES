@@ -1,0 +1,20 @@
+[Max Money]
+082A7548 05F5E0FF
+
+[All Char 255 Skill Points]
+C0000000 0000001D
+282A762F 000000FF
+DC000000 00000164
+D1000000 00000000
+
+[All Char.Max Lvl After Battle]
+C0000000 0000001D
+082A761C 004C4B40
+DC000000 00000164
+D1000000 00000000
+
+[Press Y+R to obtain any item]
+*Replace xxxx by the address of the item in http://raid.s500.xrea.com/code/3ds/00080100/item.txt
+DD000000 00000900
+182AA3BC 0000xxxx
+D2000000 00000000
