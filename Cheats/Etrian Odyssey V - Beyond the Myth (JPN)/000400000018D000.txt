@@ -1,0 +1,20 @@
+[Set Money to 99,999,999]
+081A3CF8 05F5E0FF
+
+[All Char. 255 Skill Points]
+C0000000 0000001D
+281A3D02 000000FF
+DC000000 00000148
+D1000000 00000000
+
+[All Char. Max Lvl After Battle]
+C0000000 0000001D
+081A3DAC 00DBDA6A
+DC000000 00000148
+D2000000 00000000
+
+[Press Y+R to obtain any item]
+*Replace xxxx by the address of the item in http://raid.s500.xrea.com/code/3ds/0018D000/item.txt
+DD000000 00000900
+181A6684 0000xxxx
+D2000000 00000000
