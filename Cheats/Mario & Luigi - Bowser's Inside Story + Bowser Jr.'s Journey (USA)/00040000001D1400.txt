@@ -339,3 +339,15 @@ D2000000 00000000
 00389F38 E8BD8006
 00389F3C 003E4C20
 002220F8 EB059F84
+
+[EXP Multiplier x8 v1.2]
+00296EE8 E0820181
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}
+
+[EXP Multiplier x16 v1.2]
+00296EE8 E0820201
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}
+
+[EXP Multiplier x32 v1.2]
+00296EE8 E0820281
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}

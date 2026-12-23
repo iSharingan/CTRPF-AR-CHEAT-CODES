@@ -1619,3 +1619,14 @@ D2000000 00000000
 
 [--]
 
+[EXP Multiplier x8 v1.1]
+004FEFF0 E1A01180
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}
+
+[EXP Multiplier x16 v1.1]
+004FEFF0 E1A01200
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}
+
+[EXP Multiplier x32 v1.1]
+004FEFF0 E1A01280
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}

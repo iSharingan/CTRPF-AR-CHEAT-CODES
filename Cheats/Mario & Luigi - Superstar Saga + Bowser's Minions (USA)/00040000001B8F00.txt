@@ -87,3 +87,15 @@ D1000000 00000000
 D2000000 00000000
 
 [--]
+
+[EXP Multiplier x8]
+00233C4C E0832182
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}
+
+[EXP Multiplier x16]
+00233C4C E0832202
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}
+
+[EXP Multiplier x32]
+00233C4C E0832282
+{Multiplies EXP from each enemy. Results screen, EXP bars and saved EXP all match. Use only one multiplier at a time.}
